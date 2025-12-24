@@ -1,0 +1,166 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "ORDNO-.####",
+ "creation": "2025-11-07 16:14:29.714501",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_snzj",
+  "date",
+  "column_break_fzri",
+  "trade_partner",
+  "column_break_yxed",
+  "material_type",
+  "column_break_owsg",
+  "baps_project",
+  "column_break_lbnw",
+  "show_stones",
+  "section_break_zagm",
+  "direct_cut_stone_details",
+  "section_break_tpih",
+  "remarks",
+  "section_break_mfda",
+  "ordered_by",
+  "direct_cut_stone_workflow",
+  "order_id"
+ ],
+ "fields": [
+  {
+   "fieldname": "column_break_fzri",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date"
+  },
+  {
+   "fieldname": "column_break_yxed",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Stone",
+   "fieldname": "material_type",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Material Type",
+   "options": "Stone",
+   "reqd": 1
+  },
+  {
+   "fieldname": "baps_project",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Baps Project",
+   "options": "Baps Project",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_zagm",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "direct_cut_stone_details",
+   "fieldtype": "Table",
+   "label": "Direct Cut Stone Details",
+   "options": "Direct Cut Stone Details"
+  },
+  {
+   "fieldname": "section_break_mfda",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "ordered_by",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Ordered By",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "column_break_owsg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "trade_partner",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Trade Partner",
+   "options": "Trade Partner"
+  },
+  {
+   "fieldname": "column_break_lbnw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "show_stones",
+   "fieldtype": "Button",
+   "label": "Show Stones"
+  },
+  {
+   "fieldname": "section_break_tpih",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "direct_cut_stone_workflow",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Direct Cut Stone Workflow",
+   "options": "Workflow State"
+  },
+  {
+   "fieldname": "order_id",
+   "fieldtype": "Link",
+   "label": "Order ID",
+   "options": "Direct Cut Stone",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_snzj",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-20 15:21:56.622072",
+ "modified_by": "Administrator",
+ "module": "Baps",
+ "name": "Direct Cut Stone",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
+}

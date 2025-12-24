@@ -1,0 +1,78 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-12-02 16:47:20.491214",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "user",
+  "gate_pass_no",
+  "from_site",
+  "to_site",
+  "transport_date",
+  "log_timestamp"
+ ],
+ "fields": [
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "label": "User",
+   "options": "User"
+  },
+  {
+   "fieldname": "gate_pass_no",
+   "fieldtype": "Data",
+   "label": "Gate Pass No",
+   "unique": 1
+  },
+  {
+   "fieldname": "from_site",
+   "fieldtype": "Data",
+   "label": "From Site"
+  },
+  {
+   "fieldname": "to_site",
+   "fieldtype": "Data",
+   "label": "To Site"
+  },
+  {
+   "fieldname": "transport_date",
+   "fieldtype": "Date",
+   "label": "Transport Date"
+  },
+  {
+   "default": "Now",
+   "fieldname": "log_timestamp",
+   "fieldtype": "Datetime",
+   "label": "Log Timestamp"
+  }
+ ],
+ "grid_page_length": 50,
+ "in_create": 1,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-02 16:47:20.491214",
+ "modified_by": "Administrator",
+ "module": "Baps",
+ "name": "Transportation Log",
+ "naming_rule": "By script",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

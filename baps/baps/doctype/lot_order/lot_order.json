@@ -1,0 +1,175 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "LORDID-.####",
+ "creation": "2025-11-11 17:08:00.172207",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_cnji",
+  "date",
+  "column_break_wfdh",
+  "trade_partner",
+  "column_break_eimi",
+  "site",
+  "section_break_wrbr",
+  "baps_project",
+  "column_break_stbn",
+  "item_type",
+  "column_break_ynyt",
+  "order_by",
+  "section_break_yexl",
+  "invoice_after_receipt",
+  "section_break_xyhs",
+  "volume",
+  "section_break_icsn",
+  "remarks",
+  "lord_id",
+  "lot_order"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_cnji",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "Today",
+   "fieldname": "date",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Date",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_wfdh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "trade_partner",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Trade Partner",
+   "options": "Trade Partner",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_eimi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "site",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Receiving Site",
+   "options": "Site",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_wrbr",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_stbn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "item_type",
+   "fieldtype": "Select",
+   "label": "Item Type",
+   "options": "\nBlock\nWood",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_ynyt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "order_by",
+   "fieldtype": "Data",
+   "label": "Order by",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_yexl",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "invoice_after_receipt",
+   "fieldtype": "Check",
+   "label": "Invoice to be paid after block receipt"
+  },
+  {
+   "fieldname": "section_break_icsn",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "section_break_xyhs",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "lord_id",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "LORDID",
+   "options": "Lot Order",
+   "read_only": 1
+  },
+  {
+   "fieldname": "lot_order",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Lot Order ",
+   "options": "Workflow State"
+  },
+  {
+   "fieldname": "baps_project",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Project",
+   "options": "Baps Project",
+   "reqd": 1
+  },
+  {
+   "fieldname": "volume",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Volume",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-14 10:04:18.096420",
+ "modified_by": "Administrator",
+ "module": "Baps",
+ "name": "Lot Order",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

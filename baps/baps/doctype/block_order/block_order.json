@@ -1,0 +1,161 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "BORDID-.####",
+ "creation": "2025-11-11 11:17:39.337279",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "date",
+  "column_break_vkqp",
+  "trade_partner",
+  "column_break_yljn",
+  "site",
+  "section_break_lqtk",
+  "baps_project",
+  "column_break_xfva",
+  "item_type",
+  "column_break_eevq",
+  "order_by",
+  "section_break_wdyz",
+  "invoice_after_receipt",
+  "section_break_sycy",
+  "order_detail",
+  "section_break_rfrb",
+  "remarks",
+  "block_order_id",
+  "block_order"
+ ],
+ "fields": [
+  {
+   "default": "Today",
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_vkqp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_if_empty": 1,
+   "fieldname": "trade_partner",
+   "fieldtype": "Link",
+   "label": "Trade Partner",
+   "options": "Trade Partner"
+  },
+  {
+   "fieldname": "column_break_yljn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "site",
+   "fieldtype": "Link",
+   "label": "Receiving Site",
+   "options": "Site"
+  },
+  {
+   "fieldname": "section_break_lqtk",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_xfva",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "item_type",
+   "fieldtype": "Select",
+   "label": "Item Type",
+   "options": "\nBlock\nWood"
+  },
+  {
+   "fieldname": "column_break_eevq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "order_by",
+   "fieldtype": "Data",
+   "label": "Order by",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_wdyz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "invoice_after_receipt",
+   "fieldtype": "Check",
+   "label": "Invoice to be paid after block receipt"
+  },
+  {
+   "fieldname": "section_break_sycy",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "order_detail",
+   "fieldtype": "Table",
+   "label": "Order Detail",
+   "options": "block order detail"
+  },
+  {
+   "fieldname": "section_break_rfrb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "block_order",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Block Order",
+   "options": "Workflow State",
+   "read_only": 1
+  },
+  {
+   "fieldname": "baps_project",
+   "fieldtype": "Link",
+   "label": "Project",
+   "options": "Baps Project"
+  },
+  {
+   "fieldname": "block_order_id",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Block Order ID",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-16 17:02:40.666273",
+ "modified_by": "Administrator",
+ "module": "Baps",
+ "name": "Block Order",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
